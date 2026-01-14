@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Farmers Corner</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Farmers Corner 🌾</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Fresh Farm Produce, Direct From Farmers</h2>
+  <p>Buy healthy, affordable, and locally sourced food.</p>
+  <a href="products.html" class="btn">Shop Now</a>
+</section>
+
+<footer>
+  <p>&copy; 2026 Farmers Corner | Sumi Chilangwa</p>
+</footer>
+
+</body>
+</html>
+
